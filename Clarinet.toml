@@ -1,0 +1,23 @@
+[project]
+name = "kronos-supervision-protocol1"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/kronos-supervision-protocol1/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.kronos-supervision-protocol1]
+path = "contracts/kronos-supervision-protocol1.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
